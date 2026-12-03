@@ -1,8 +1,4 @@
-# Dopamine: Differentially Private Federated Learning on Medical Data
-
-- Please read the paper here: https://arxiv.org/abs/2101.11693 
-
-- 🏆 Chosen as the best submission to [ITU AI/ML in 5G Challenge](https://www.itu.int/en/ITU-T/AI/challenge/2020/Pages/default.aspx) for [ITU-ML-5G-PS-022](https://sites.google.com/view/iitd5g/challenge-problems/privacy-preserving-aiml-in-5g-networks-for-healthcare-applications)
+Differentially Private Federated Learning on Medical Data
 
 
 ## Abstract 
@@ -27,18 +23,3 @@ Please use this link to get an inference on a Diabetic Retinopathy medical image
 https://imperial-diagnostics.herokuapp.com/
 
 (Note: implementing the pure private inference is still in progress...)
-
-## Citation
-If you find the provided code or the proposed algorithms useful, please cite this work as:
-```bibtex
-@article{malekzadeh2021dopamine,
-  title={Dopamine: Differentially Private Federated Learning on Medical Data},
-  author={Malekzadeh, Mohammad and Hasircioglu, Burak and  Mital, Nitish and  Katarya, Kunal and Ozfatura,  Mehmet Emre and Gündüz, Deniz}, 
-  journal= {The Second AAAI Workshop on Privacy-Preserving Artificial Intelligence (PPAI-21)},
-  year={2021},
-  url = {https://github.com/ipc-lab/private-ml-for-health}
-}
-```
-
-## Collaboration/Contribution
-We kindly welcome collaboration and/or contribution to this work. Please feel free to drop a line to us via email or by opening an issue.  
